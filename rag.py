@@ -93,7 +93,8 @@ def generate(question: str, context: list[Chunk]) -> str:
             system=SYSTEM_PROMPT,
             messages=[{"role": "user", "content": prompt}],
         )
-        return resp.content[0].text
+        # Join only the text blocks: the reply can also contain other block types (e.g. thinking)
+        return "".join(b.text for b in resp.content if b.type == "text")
 
     if provider == "openai":
         from openai import OpenAI
