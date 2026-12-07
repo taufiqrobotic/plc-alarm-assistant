@@ -1,0 +1,12 @@
+code,station,message,likely_causes,actions
+A101,Input Loader,Pick-up vacuum not reached,"Clogged vacuum pad; torn suction cup; vacuum sensor threshold too high; part missing in tray","Clean or replace the suction cup; check vacuum line for leaks; verify vacuum switch setting (typical -60 kPa); confirm part present in tray"
+A102,Input Loader,Pick-and-place Z-axis home timeout,"Servo alarm; home sensor dirty or misaligned; brake not released","Check servo amplifier alarm code; clean home sensor; confirm brake release output is ON before homing"
+A205,Rotary Index Table,Index move not complete within 2.0 s,"Mechanical jam at a station; index cam sensor failure; servo torque limit reached","Inspect all 4 stations for jammed parts; check index-complete sensor LED; review servo torque monitor"
+A206,Rotary Index Table,Index position sensor mismatch,"Table moved during E-stop recovery; sensor bracket loose","Run table re-home sequence; tighten sensor bracket; confirm station tracking data after re-home"
+A310,Test Contactor,Contact force out of range,"Worn pogo pins; incorrect contactor height; plunger air pressure low","Measure air pressure (spec 0.4-0.5 MPa); inspect pogo pins under microscope; re-teach contactor height"
+A311,Test Contactor,Tester handshake timeout (EOT not received),"Tester busy or crashed; GPIB/TTL cable loose; wrong test program loaded","Check tester screen for errors; reseat handshake cable; confirm correct program and lot loaded"
+A420,Vision Inspection,Vision NG rate above limit (5 consecutive),"Lighting degraded; lens dirty; wrong recipe selected; real defect batch","Clean lens and check light intensity; confirm recipe matches device; quarantine units and inform QA"
+A421,Vision Inspection,Camera trigger lost,"Encoder or trigger cable loose; camera not in run mode","Check trigger I/O LED; set camera to run mode; reseat Ethernet/trigger cable"
+A530,Output Sorter,Bin full - sort bin 3,"Bin not emptied; bin full sensor stuck ON","Empty bin 3 and press reset; clean bin-full sensor"
+A900,Safety,Door open during auto run,"Operator opened door; door switch faulty or misaligned","Close door, reset safety relay, restart from cycle start; if repeated, inspect door switch alignment. Never bypass the door interlock."
+A901,Safety,Emergency stop pressed,"E-stop button pressed; safety relay fault","Identify which E-stop was pressed and why; release, reset safety circuit, run recovery and re-home before auto"

@@ -1,0 +1,12 @@
+{"question": "Vacuum not reached at the loader, what do I check?", "expected_source": "alarms.csv#A101"}
+{"question": "The index table did not finish moving in time", "expected_source": "alarms.csv#A205"}
+{"question": "Table position sensor does not match after recovery", "expected_source": "alarms.csv#A206"}
+{"question": "Tester never sent EOT", "expected_source": "alarms.csv#A311"}
+{"question": "What air pressure should the contactor plunger have?", "expected_source": "alarms.csv#A310"}
+{"question": "Too many vision NG in a row", "expected_source": "alarms.csv#A420"}
+{"question": "How do I recover the machine after an emergency stop?", "expected_source": "recovery_procedures.md#E-stop recovery"}
+{"question": "How often should I replace suction cups?", "expected_source": "recovery_procedures.md#Vacuum pick-up problems"}
+{"question": "What should I clean every day?", "expected_source": "preventive_maintenance.md#Daily"}
+{"question": "When do I back up the PLC program?", "expected_source": "preventive_maintenance.md#Monthly"}
+{"question": "Bin 3 is full", "expected_source": "alarms.csv#A530"}
+{"question": "Can I increase the handshake timeout?", "expected_source": "recovery_procedures.md#Tester handshake problems"}
